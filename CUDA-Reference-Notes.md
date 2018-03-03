@@ -23,3 +23,4 @@ Welcome to the CUDAStudy wiki!
 
 ## References.
 - [CUDA C Programming Guide@Nvidia](http://docs.nvidia.com/cuda/pdf/CUDA_C_Programming_Guide.pdf)
+- [**getopt** and **getopt_long** on windows@github](https://github.com/takamin/win-c)
