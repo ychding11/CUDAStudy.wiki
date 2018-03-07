@@ -5,7 +5,7 @@ Welcome to the CUDAStudy wiki!
 - Application's choice about how to use cuda.
 - What is the "Just-In-Time" compilation for PTX code?
 - How about CUDA binary's compatibility?
-- How about PTX's compatibility with "compute capability"?
+- How about PTX's compatibility with "compute capability"? "compute capability" == "SM Version"
 - What's about 64-bit device code? Does it really has any advantage?
 - How to check asynchronous errors? _**Clear global error variable, launch asynchronous call, synchronize device, fetch error variable.**_
 
