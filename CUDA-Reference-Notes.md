@@ -12,8 +12,10 @@ Welcome to the CUDAStudy wiki!
 ***
 
 - CUDA has no explicit initialize code, so what happens after launching a kernel? What would CUDA runtime do?
-- The concept of "p-rimary context" of CUDA is a kind of abstract. It is shared by all host threads of an application.
-- cudaDeviceReset() destroys the primary context.
+- The concept of "primary context" of CUDA is a kind of abstract. It is shared by all host threads of an application.
+- Host thread maintains "CUDA Context" by a stack.
+- "CUDA Context" is analogous to "Process" in OS as a collection of **resources, data and operations**.
+- **cudaDeviceReset()** destroys the primary context.
 - "linear memory" and "CUDA array".
 - How to interpret "40-bit" device address space.
 - "Pitch", size of a row elements in byte.
