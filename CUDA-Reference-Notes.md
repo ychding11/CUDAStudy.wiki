@@ -14,7 +14,7 @@ Welcome to the CUDAStudy wiki!
 - CUDA has no explicit initialize code, so what happens after launching a kernel? What would CUDA runtime do?
 - The concept of "primary context" of CUDA is a kind of abstract. It is shared by all host threads of an application.
 - Host thread maintains "CUDA Context" by a stack.
-- "CUDA Context" is analogous to "Process" in OS as a collection of **resources, data and operations**.
+- "CUDA Context" is analogous to "Process" in OS as a collection of **distinct address space, resources, data and operations**. It is managed by usage count.
 - **cudaDeviceReset()** destroys the primary context.
 - "linear memory" and "CUDA array".
 - How to interpret "40-bit" device address space.
@@ -22,6 +22,11 @@ Welcome to the CUDAStudy wiki!
 - "__shared__", shared memory size is determined at compiling stage.
 - "page-locked host memory", "write-combing memory", "mapped memory".
 
+***
+
+- "Dynamic Parallelism", CUDA kernel can create new kernel.
+- "a parent block launchs a child grid." It is not granteed child grid begin executing.
+- "cocurrency between blocks" is unsafe.
 
 ## References.
 - [CUDA C Programming Guide@Nvidia](http://docs.nvidia.com/cuda/pdf/CUDA_C_Programming_Guide.pdf)
