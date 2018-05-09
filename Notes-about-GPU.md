@@ -34,5 +34,29 @@ Wait for Update.
   - A 16-byte semaphore contains the PAYLOAD and a TIMESTAMP.
   - The TIMESTAMP indicates the time when the semaphore was written
 
+### Subcontexts 
+- Subcontexts  adds support to the graphics/compute engine for multiple **address spaces** and **compute state** in a single context. 
+- Subcontexts are a compute feature, meaning there can be up to 64 sets of compute class state in a Context, but only one set of graphics state.
+  - Each Subcontext has separate class state, a separate address space, and some separate PRI state.
+  - The vast majority of Compute PRI state will be share state, meaning it will affect all Subcontexts.
+### Virtual Engine
+- The Graphics Engine supports 64 Virtual Engines, supporting 64 Virtual Compute Engines (VCEs) and one Virtual Graphics Engine (VGE). 
+- Each Subcontext runs on one Virtual Engine. Therefore, for the Subcontexts feature, the Graphics Engine supports 64 bind points, each bind point identified by a Virtual Engine ID (VEID). 
+- All virtual addresses are accompanied by a VEID, so all Compute units explicitly supply one of 64 VEIDs
+- graphics-only units always use VEID0, which is explicitly supplied to the MMU, but can be implicit within graphics units. 
+
+### Subcontext  TSG
+- Subcontexts that share a context share a new type of Time Slice Group (TSG), called a Subcontext TSG
+- each Channel within the Subcontext TSG belongs to exactly one Subcontext. 
+- The number of Channels in a TSG is being increased to 128. 64 Subcontexts are supported, 
+- each Subcontext can have two Channels, but the mapping is fully programmable.
+
+### Host changes Channels
+- When Host changes Channels, it sends FE the VEID of the new Channel.
+- Address Translation Service (ATS) lets the GPU use the CPU’s page table, rather than its own page table, by providing translations from Guest Virtual Addresses to System Physical Addresses. 
+  - The translations are cached in the GPU’s TLBs.
+  - NV_RAMIN_SC_ENABLE_ATS(i) tells whether subcontext i is ATS enabled or not.
+  - In case, set to TRUE, GMMU will look for VA->PA translations into both GMMU and ATS page tables.
+  - ATS can be enabled or disabled per subcontext.
 
 -->
