@@ -2,6 +2,11 @@
 - It is one of the main steps in image processing, dividing a digital image into multiple regions.
   - to analyze those region
   - to distinguish different objects in the image
+  - determine the quality of further image processing process
+  - Threshold, Edge, and Region based
+- Two basic parameters for image segmentation algorithm
+   - the property of a pixel in an image
+   - information of pixels near to that pixel
 
 ## Concepts
 - pixel set of Background, pixel set of Foreground.
