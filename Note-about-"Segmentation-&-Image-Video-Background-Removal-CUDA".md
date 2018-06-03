@@ -35,6 +35,7 @@
 
 ## Resources
 - [A Survey:Image Segmentation Techniques, pdf](http://ijfcc.org/papers/274-B317.pdf)
+- [Interactive Graph Cuts for Optimal Boundary & Region Segmentation of Objects in N-D Images, pdf](http://vision.stanford.edu/teaching/cs231b_spring1213/papers/ICCV03_BoykovJolly.pdf)
 - [Image-Video-Background-Removal@GTC2012](http://on-demand.gputechconf.com/gtc/2012/presentations/S0052-Fast-High-Quality-Image-Video-Background-Removal-with-CUDA.pdf)
 - [graph-cut-for-image-segmentation@Matlab Implementation](https://ww2.mathworks.cn/matlabcentral/fileexchange/40669-graph-cut-for-image-segmentation)
 - [code-for-image-segmentation-of-Computer Vision Research Group@the University of Western Ontario](http://vision.csd.uwo.ca/code/)
