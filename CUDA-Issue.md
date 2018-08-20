@@ -37,3 +37,8 @@
 ## It takes a long time to init curand state
 - It takes **13s** to generate a 1024x1024 curand states.
   - breaks down whole kernel into sub-kernel of 256x256 because of big kernel time out
+
+## DOF becomes Motion Blur
+- camera dof effect created by thin lens becomes motion blur effects.
+- sphere would move to top-right corner with samples per pixel increase.
+- maybe curand has bug, not verified yet.
