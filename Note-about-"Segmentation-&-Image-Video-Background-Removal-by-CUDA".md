@@ -10,10 +10,8 @@
 
 ## Concepts
 - pixel set of Background, pixel set of Foreground.
-- spatial constraint
-- color constraint
-- Gaussian Mixture Model
-- RGB Histogram Model
+- spatial constraint, color constraint
+- Gaussian Mixture Model, RGB Histogram Model
 
 ## Segmentation
 - Statement
